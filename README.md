@@ -5,7 +5,7 @@ A Preregistered Validity Audit of a Downsized Frozen-Student Replication of
 Sherpa's Simulator"* (manuscript prepared for the *Journal of Educational
 Data Mining*).
 
-**Author:** Prabhu Rangaraju
+**Author:** pchi1606
 
 ## One command
 

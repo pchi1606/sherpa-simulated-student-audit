@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Author: Prabhu Rangaraju
 # One-command reproduction of the S9 Sherpa student-simulator audit analysis.
 #
 # Usage:  bash reproduce.sh

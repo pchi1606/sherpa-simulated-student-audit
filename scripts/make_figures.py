@@ -4,7 +4,6 @@ Reads results/trajectories.jsonl (300 episodes) and analysis/real_pool.json
 (5,000 real sequences). Writes paper/figures/*.png. No mock data; every
 plotted value is computed from the banked artifacts.
 
-Author: Prabhu Rangaraju.
 """
 import json
 import numpy as np

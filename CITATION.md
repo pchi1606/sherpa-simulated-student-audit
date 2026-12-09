@@ -2,14 +2,14 @@
 
 ## Paper
 
-Prabhu Rangaraju. *No Learning Under This Protocol:
+pchi1606. *No Learning Under This Protocol:
 A Preregistered Validity Audit of a Downsized Frozen-Student Replication of
 Sherpa's Simulator.* Manuscript
 prepared for the *Journal of Educational Data Mining*. 2026.
 
 ```bibtex
 @unpublished{rangaraju2026sherpa,
-  author = {Rangaraju, Prabhu},
+  author = {pchi1606},
   title  = {No Learning Under This Protocol:
             A Preregistered Validity Audit of a Downsized Frozen-Student
             Replication of {Sherpa}'s Simulator},
@@ -21,7 +21,7 @@ prepared for the *Journal of Educational Data Mining*. 2026.
 ## Code
 
 The analysis code in this package (`scripts/`, `reproduce.sh`) was authored
-by Prabhu Rangaraju for this paper.
+by pchi1606 for this paper.
 
 ## Datasets
 

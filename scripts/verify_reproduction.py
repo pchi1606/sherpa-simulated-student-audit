@@ -1,6 +1,5 @@
 """Verifier for the S9 reproduction package.
 
-Author: Prabhu Rangaraju.
 
 Recomputes every headline number of the paper from the bundled artifacts
 (data/trajectories.jsonl, data/real_pool.json) and checks them against

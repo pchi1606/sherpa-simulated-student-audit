@@ -1,6 +1,5 @@
 """Clean-room recomputation of S9 audit metrics from preregistration definitions.
 
-Author: Prabhu Rangaraju.
 
 
 Implements PREREGISTRATION.md Section 6 (Metrics) and Section 7 (Statistical
